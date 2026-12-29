@@ -1,5 +1,12 @@
 # 模型余额 · dsh-provider-balance
 
+## 从本仓库安装（v0.4.0）
+
+- DSH 插件页 → 添加插件，输入 GitHub 链接：`https://github.com/opusmm/dsh-provider-balance`
+- 或用 Release 安装包：
+  `dsh plugin --profile web add https://github.com/opusmm/dsh-provider-balance/releases/download/v0.4.0/dsh-provider-balance-0.4.0.tgz`
+- 使用说明见仓库内《使用说明书.md》；安装包已去掉 `private` 标记以便发布。
+
 DeepSeek Harness 插件：自动发现「设置 → 模型」里已配置的模型提供商路由，查询并展示每个提供商自己的余额 / 额度。
 
 - **设置页**：`设置 → 模型余额`，每个提供商一张卡片；当前默认模型所属提供商标记「当前」。
