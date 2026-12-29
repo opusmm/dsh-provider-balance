@@ -1,0 +1,12 @@
+# dsh-provider-balance bundle patch.
+# Installs one Host+Client plugin row. Edit the config under this row id
+# (`provider-balance`) in your profile's cordis.patch.yml to override defaults.
+- insert:
+    - id: provider-balance
+      name: dsh-provider-balance
+      config:
+        refreshIntervalSec: 60
+        cacheTtlSec: 45
+        timeoutMs: 10000
+        dockChip: true
+        providers: {}

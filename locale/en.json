@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model balances",
+    "description": "Discovers configured model providers and shows each provider's balance or quota. Zero-input auto-probing supports New-API token quota, OpenAI billing (including credit_grants), LiteLLM Proxy (/key/info), and native provider endpoints. For any non-New-API site, a universal dual-engine console capture lets you sign in inside a temporary Chromium window and click (or type) the visible balance: DSH reverse-matches and verifies a direct HTTP API first (zero ongoing browser overhead), and automatically falls back to a persistent profile with on-demand headless DOM reading for SSR/WAF-protected sites. Request import (cURL bash/cmd, fetch, PowerShell with optional balance-by-example matching), collapsible advanced manual configuration (with dry-run test and reset), New-API account sign-in, and manual token+UID remain available. Disabling the plugin removes all UI surfaces, the RPC route and any active browser session."
+  }
+}
